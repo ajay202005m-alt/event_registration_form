@@ -41,27 +41,6 @@ This project uses no build tools or dependencies.
    ```
 3. Visit http://localhost:8000.
 
-## Deploy with GitHub Pages
-
-1. Open [Settings → Pages](https://github.com/ajay202005m-alt/event_registration_form/settings/pages).
-2. Under **Build and deployment**, select **Deploy from a branch**.
-3. Choose branch `main` and folder `/(root)`.
-4. Click **Save** and wait for GitHub Pages to publish.
-5. Visit https://ajay202005m-alt.github.io/event_registration_form/.
-
-## Validation checklist
-
-- [ ] Submit the empty form: every required field should show an error.
-- [ ] Enter an invalid email and confirm the email error appears.
-- [ ] Enter fewer or more than 10 digits and confirm the phone error appears.
-- [ ] Correct each invalid field and confirm its error disappears.
-- [ ] Leave the workshop unselected and confirm its error appears.
-- [ ] Leave terms unchecked and confirm its error appears.
-- [ ] Submit valid details and confirm the summary appears without a page reload.
-- [ ] Use only the keyboard to reach and operate every control.
-- [ ] Confirm screen readers can identify field labels and error messages.
-- [ ] Check the layout at a narrow mobile viewport.
-
 ## Important note
 
 This is a front-end demonstration. Form submissions are validated in the browser and are not sent to a backend or stored in a database. Do not enter sensitive personal information.
