@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Register for the college event and choose a hands-on workshop. Accessible form with clear validation and instant confirmation.">
+  <meta name="theme-color" content="#14213d">
+  <title>College Event Registration</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to registration form</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" aria-label="Campus Connect home">Campus<span>Connect</span></a>
+      <p>College events, ideas and opportunities.</p>
+    </div>
+  </header>
+
+  <main id="main" class="page-shell">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">CAMPUS CONNECT PRESENTS</p>
+      <h1 id="page-title">Build something brilliant.</h1>
+      <p>Join us for a day of learning, creativity and hands-on workshops. Complete the form below to reserve your place.</p>
+      <div class="event-meta" aria-label="Event details">
+        <span><span aria-hidden="true">📅</span> College Event</span>
+        <span><span aria-hidden="true">🎓</span> Open to all study years</span>
+      </div>
+    </section>
+
+    <section class="form-card" aria-labelledby="form-title">
+      <div class="form-heading">
+        <div>
+          <p class="eyebrow">YOUR DETAILS</p>
+          <h2 id="form-title">Event registration</h2>
+          <p class="form-note">Fields marked with <span aria-hidden="true">*</span> are required.</p>
+        </div>
+        <span class="step-label">REGISTRATION</span>
+      </div>
+
+      <form id="registration-form" novalidate>
+        <div class="field">
+          <label for="full-name">Full name <span aria-hidden="true">*</span></label>
+          <input id="full-name" name="fullName" type="text" autocomplete="name" placeholder="e.g. Aditi Sharma" required aria-describedby="name-error">
+          <p class="field-error" id="name-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="email">Email address <span aria-hidden="true">*</span></label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="email-error">
+          <p class="field-error" id="email-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone number <span aria-hidden="true">*</span></label>
+          <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile number" maxlength="10" required aria-describedby="phone-help phone-error">
+          <p class="field-help" id="phone-help">Enter a 10-digit phone number without the country code.</p>
+          <p class="field-error" id="phone-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="study-year">Year of study <span aria-hidden="true">*</span></label>
+          <select id="study-year" name="studyYear" required aria-describedby="year-error">
+            <option value="">Select your year</option>
+            <option value="1st Year">1st Year</option>
+            <option value="2nd Year">2nd Year</option>
+            <option value="3rd Year">3rd Year</option>
+            <option value="4th Year">4th Year</option>
+            <option value="Postgraduate">Postgraduate</option>
+          </select>
+          <p class="field-error" id="year-error"></p>
+        </div>
+
+        <fieldset class="field choice-field" aria-describedby="workshop-error">
+          <legend>Choose a workshop <span aria-hidden="true">*</span></legend>
+          <p class="field-help">Select one workshop to attend.</p>
+          <div class="radio-options">
+            <label class="choice-card"><input type="radio" name="workshop" value="Web Development"><span><strong>Web Development</strong><small>Build responsive websites</small></span></label>
+            <label class="choice-card"><input type="radio" name="workshop" value="Machine Learning"><span><strong>Machine Learning</strong><small>Explore data and intelligent models</small></span></label>
+            <label class="choice-card"><input type="radio" name="workshop" value="UI/UX Design"><span><strong>UI/UX Design</strong><small>Design useful digital experiences</small></span></label>
+          </div>
+          <p class="field-error" id="workshop-error"></p>
+        </fieldset>
+
+        <div class="field terms-field">
+          <label class="checkbox-label" for="terms">
+            <input id="terms" name="terms" type="checkbox" required aria-describedby="terms-error">
+            <span>I agree to the event terms and conditions. <span aria-hidden="true">*</span></span>
+          </label>
+          <p class="field-error" id="terms-error"></p>
+        </div>
+
+        <p class="privacy-note">Your details are used only for this sample registration experience. No information is sent to a server.</p>
+        <button class="submit-button" type="submit">Submit registration <span aria-hidden="true">→</span></button>
+      </form>
+
+      <section id="success-panel" class="success-panel" tabindex="-1" aria-labelledby="success-title" hidden>
+        <div class="success-icon" aria-hidden="true">✓</div>
+        <p class="eyebrow">REGISTRATION COMPLETE</p>
+        <h2 id="success-title">You're on the list!</h2>
+        <p class="success-copy">Your details have been recorded in this demo. Here's your registration summary.</p>
+        <dl id="confirmation-details" class="confirmation-details"></dl>
+        <button id="register-another" class="secondary-button" type="button">Register another person</button>
+      </section>
+    </section>
+    <p class="page-footer">Made for curious minds. <span aria-hidden="true">✦</span></p>
+  </main>
+</body>
+</html>
